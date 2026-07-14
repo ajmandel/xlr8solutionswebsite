@@ -147,7 +147,18 @@ body {
 .updates-panel h2 { margin: 0; max-width: 800px; font-family: Inter, ui-sans-serif; font-size: clamp(2.5rem, 5vw, 5rem); line-height: 1; letter-spacing: -.05em; }
 .updates-panel p:not(.eyebrow) { max-width: 650px; color: #b8c2bd; font-size: 1.08rem; margin: 28px 0 34px; }
 
-.site-footer { min-height: 150px; display: grid; grid-template-columns: 1fr auto auto; gap: 30px; align-items: center; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+.site-footer {
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 2rem 1.5rem;
+  color: #94a3b8;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.site-footer p {
+  max-width: 64rem;
+  margin: 0 auto;
+}
 .footer-brand { color: var(--ink); font-family: Inter, ui-sans-serif; font-weight: 800; font-size: 1.1rem; }
 .footer-brand span { font-weight: 500; }
 
